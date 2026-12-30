@@ -5,6 +5,7 @@ import { HiOutlineExternalLink } from "react-icons/hi";
 import SectionHeading from "../ui/SectionHeading";
 import Button from "../ui/Button";
 import { projects } from "../../data/projects";
+import Landings from "./Landings";
 
 function ProjectCard({ project }) {
   const { t } = useTranslation();
@@ -58,22 +59,27 @@ export default function Projects() {
   const { t } = useTranslation();
 
   return (
-    <section className="mx-auto max-w-content px-4 py-20 sm:px-6">
-      <SectionHeading
-        eyebrow={t("nav.projects")}
-        title={
-          <>
-            {t("projects.title")} <span className="text-primary">{t("projects.title_highlight")}</span>
-          </>
-        }
-        subtitle={t("projects.subtitle")}
-      />
+    <>
+      <section className="mx-auto max-w-content px-4 py-20 sm:px-6">
+        <SectionHeading
+          eyebrow={t("nav.projects")}
+          title={
+            <>
+              {t("projects.title")}{" "}
+              <span className="text-primary">{t("projects.title_highlight")}</span>
+            </>
+          }
+          subtitle={t("projects.subtitle")}
+        />
 
-      <div className="mt-10 grid grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-3">
-        {projects.map((project) => (
-          <ProjectCard key={project.titleKey} project={project} />
-        ))}
-      </div>
-    </section>
+        <div className="mt-10 grid grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-3">
+          {projects.map((project) => (
+            <ProjectCard key={project.titleKey} project={project} />
+          ))}
+        </div>
+      </section>
+
+      <Landings />
+    </>
   );
 }

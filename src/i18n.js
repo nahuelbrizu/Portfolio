@@ -113,6 +113,28 @@ const resources = {
       "projects.view_project": "Code",
       "projects.view_demo": "Live demo",
 
+      // Landings section (raices-network.com.ar showcase)
+      "landings.eyebrow": "Landing pages",
+      "landings.title": "Landings for local",
+      "landings.title_highlight": "businesses",
+      "landings.subtitle":
+        "Static landing pages with a WhatsApp bot, built from a single Astro template with four visual styles. One sample per industry and style, published on raices-network.com.ar.",
+      "landings.filter_label": "Filter by industry",
+      "landings.rubro.all": "All",
+      "landings.rubro.restaurante": "Restaurants",
+      "landings.rubro.taller": "Auto repair",
+      "landings.rubro.repuestos": "Car parts",
+      "landings.rubro.tienda": "Shops",
+      "landings.rubro.estetica": "Beauty",
+      "landings.rubro.ferreteria": "Hardware stores",
+      "landings.rubro.juridico": "Law firms",
+      "landings.style.modern": "Modern",
+      "landings.style.warm": "Warm",
+      "landings.style.bold": "Bold",
+      "landings.style.premium": "Premium",
+      "landings.disclaimer":
+        "The businesses, prices and addresses in these samples are fictional.",
+
       "resume.title": "Resume",
       "resume.subtitle": "Download or preview my CV in English or Spanish.",
       "resume.download": "Download CV",
@@ -255,6 +277,28 @@ const resources = {
 
       "projects.view_project": "Código",
       "projects.view_demo": "Demo en vivo",
+
+      // Sección de landings (muestras de raices-network.com.ar)
+      "landings.eyebrow": "Landings",
+      "landings.title": "Landings para",
+      "landings.title_highlight": "comercios",
+      "landings.subtitle":
+        "Landings estáticas con bot de WhatsApp, hechas con una sola plantilla Astro y cuatro estilos visuales. Una muestra por rubro y estilo, publicadas en raices-network.com.ar.",
+      "landings.filter_label": "Filtrar por rubro",
+      "landings.rubro.all": "Todos",
+      "landings.rubro.restaurante": "Restaurantes",
+      "landings.rubro.taller": "Talleres",
+      "landings.rubro.repuestos": "Repuestos",
+      "landings.rubro.tienda": "Tiendas",
+      "landings.rubro.estetica": "Estética",
+      "landings.rubro.ferreteria": "Ferreterías",
+      "landings.rubro.juridico": "Estudios jurídicos",
+      "landings.style.modern": "Moderno",
+      "landings.style.warm": "Familiar",
+      "landings.style.bold": "Alto impacto",
+      "landings.style.premium": "Premium",
+      "landings.disclaimer":
+        "Los comercios, precios y direcciones de las muestras son de ejemplo.",
 
       "resume.title": "Currículum",
       "resume.subtitle": "Descargá o previsualizá mi CV en español o inglés.",
